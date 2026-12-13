@@ -1,0 +1,1 @@
+{"slots":["Mon","Tue","Wed"],"groups":{"spin":2,"materials":2},"requests":[{"id":"spin-noise","group":"spin","value":9,"available":["Mon","Tue"]},{"id":"spin-rabi","group":"spin","value":7,"available":["Tue","Wed"]},{"id":"wafer-test","group":"materials","value":8,"available":["Mon","Wed"]},{"id":"extra-scan","group":"spin","value":2,"available":["Mon","Wed"]}]}
